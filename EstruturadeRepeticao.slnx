@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ex01/ex01.csproj" Id="b6c2d6f4-98cf-45b4-938b-fb4c8b6dd6f7" />
+  <Project Path="ex02/ex02.csproj" Id="7d071475-445c-43a1-ab52-50b7b7b2b680" />
+  <Project Path="ex03/ex03.csproj" Id="0ad630fc-4469-43c1-a709-399107d026f7" />
+  <Project Path="ex04/ex04.csproj" Id="1d5727a6-80d9-4a39-83c5-61d589d4e5ab" />
+  <Project Path="ex05/ex05.csproj" Id="49ca1180-7c3a-43ef-8dcc-bb13ee4b7d63" />
+</Solution>
